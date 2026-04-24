@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    text-align: center;
+}
+
+/* HEADER */
+.header {
+    padding: 20px;
+}
+
+.header h1 {
+    font-size: 2.2rem;
+}
+
+/* SEARCH */
+.search-section {
+    margin: 20px;
+}
+
+.search-section input {
+    padding: 12px;
+    width: 220px;
+    border-radius: 10px;
+    border: none;
+}
+
+.search-section button {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    margin: 5px;
+    background: orange;
+    cursor: pointer;
+}
+
+/* QUICK */
+.quick-cities button {
+    margin: 5px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: #00c6ff;
+    cursor: pointer;
+}
+
+/* CARD */
+.weather-card {
+    background: rgba(0,0,0,0.4);
+    padding: 20px;
+    width: 300px;
+    margin: auto;
+    border-radius: 20px;
+}
+
+.weather-card img {
+    width: 90px;
+}
+
+/* INFO */
+.extra-info {
+    display: flex;
+    justify-content: space-around;
+}
+
+/* FORECAST */
+.forecast {
+    margin-top: 40px;
+}
+
+#forecastContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.forecast-card {
+    background: rgba(255,255,255,0.2);
+    margin: 8px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 120px;
+}

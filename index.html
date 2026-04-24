@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Clima RD Pro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSSW.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>🌴 Clima en República Dominicana</h1>
+    <p>Datos en tiempo real (sin API key)</p>
+</header>
+
+<main>
+
+<section class="search-section">
+    <input type="text" id="cityInput" placeholder="Ej: Santo Domingo">
+    <button onclick="getWeather()">Buscar</button>
+    <button onclick="getMyLocation()">📍 Mi ubicación</button>
+</section>
+
+<section class="quick-cities">
+    <button onclick="quickSearch('Santo Domingo')">Santo Domingo</button>
+    <button onclick="quickSearch('Santiago')">Santiago</button>
+    <button onclick="quickSearch('La Romana')">La Romana</button>
+    <button onclick="quickSearch('Punta Cana')">Punta Cana</button>
+</section>
+
+<section class="weather-container">
+    <div class="weather-card">
+        <h2 id="cityName">Ciudad</h2>
+        <img id="weatherIcon" src="">
+        <p id="temperature">--°C</p>
+        <p id="description">Descripción</p>
+
+        <div class="extra-info">
+            <div>💧 <span id="humidity">--</span>%</div>
+            <div>💨 <span id="wind">--</span> km/h</div>
+        </div>
+    </div>
+</section>
+
+<section class="forecast">
+    <h2>Pronóstico 7 días</h2>
+    <div id="forecastContainer"></div>
+</section>
+
+</main>
+
+<footer>
+    <p>Proyecto web con API de clima de Reybel Beras Promocionado por Jery para el modulo de soluciones Web</p>
+</footer>
+
+<script src="JJVW.js"></script>
+</body>
+</html>
